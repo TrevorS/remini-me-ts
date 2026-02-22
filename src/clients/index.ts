@@ -1,0 +1,9 @@
+export { AttendanceClient } from "./attendance.client.js";
+export { AuthClient } from "./auth.client.js";
+export { CalendarClient } from "./calendar.client.js";
+export { ChildrenClient } from "./children.client.js";
+export { ClassroomsClient } from "./classrooms.client.js";
+export { FeedClient } from "./feed.client.js";
+export { MessagesClient } from "./messages.client.js";
+export { NotificationsClient } from "./notifications.client.js";
+export { ProfilesClient } from "./profiles.client.js";
